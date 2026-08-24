@@ -4,10 +4,11 @@
 <br>
 
 ```bash
-claude plugin install alive@walnut
+claude plugin marketplace add alivecontext/alive
+claude plugin install alive
 ```
 
 <br>
 <p align="center">
-<a href="https://alivecontext.com">alivecontext.com</a> · <a href="https://walnut.world">walnut.world</a> · <a href="https://github.com/stackwalnuts/walnut">GitHub</a> · <a href="https://x.com/stackwalnuts">X</a>
+<a href="https://alivecontext.com">alivecontext.com</a> · <a href="https://walnut.world">walnut.world</a> · <a href="https://github.com/alivecontext/alive">GitHub</a> · <a href="https://x.com/stackwalnuts">X</a>
 </p>
